@@ -1,0 +1,13 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/history_title"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:gravity="center_vertical"
+    android:textColor="#222"
+    android:textStyle="normal"
+    android:background="?attr/selectableItemBackground"
+    android:maxLines="1"
+    android:ellipsize="end"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:textSize="17sp"/>

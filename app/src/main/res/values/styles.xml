@@ -1,0 +1,78 @@
+<resources>
+    <!-- Base application theme. Customize as needed. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">#60B8C4</item>
+        <item name="colorPrimaryDark">#1976D2</item>
+        <item name="colorAccent">#4978F4</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#222222</item>
+    </style>
+
+    <!-- Custom style for Main Buttons -->
+    <style name="MainButtonStyle">
+        <item name="android:backgroundTint">#6C55B3</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:paddingLeft">26dp</item>
+        <item name="android:paddingRight">26dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+
+    <!-- Custom style for BottomSheetDialog -->
+    <style name="CustomBottomSheetDialog" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CustomBottomSheet</item>
+    </style>
+
+    <style name="CustomBottomSheet" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <!-- Card style (for elevation and rounded corners, add this to your layouts if needed) -->
+    <style name="CardStyle">
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:elevation">3dp</item>
+        <item name="android:padding">18dp</item>
+        <item name="android:layout_margin">12dp</item>
+        <!-- For true rounded corners, use a drawable as background -->
+    </style>
+
+    <!-- Example for rounded corners background for buttons -->
+    <!-- Use this as android:background="@drawable/rounded_button_bg" in your Button XML -->
+    <!--
+    <drawable name="rounded_button_bg">
+        <shape xmlns:android="http://schemas.android.com/apk/res/android"
+            android:shape="rectangle">
+            <solid android:color="#6C55B3"/>
+            <corners android:radius="28dp"/>
+        </shape>
+    </drawable>
+    -->
+
+    <!-- Example for rounded corners background for cards -->
+    <!-- Use this as android:background="@drawable/card_bg" in your card layouts-->
+    <!--
+    <drawable name="card_bg">
+        <shape xmlns:android="http://schemas.android.com/apk/res/android"
+            android:shape="rectangle">
+            <solid android:color="#FFFFFF"/>
+            <corners android:radius="18dp"/>
+            <stroke android:width="1dp" android:color="#EEEEEE"/>
+        </shape>
+    </drawable>
+    -->
+
+    <!-- Example for rounded logout button -->
+    <!-- Use this as android:background="@drawable/btn_logout_rounded" in your Button XML -->
+    <!--
+    <drawable name="btn_logout_rounded">
+        <shape xmlns:android="http://schemas.android.com/apk/res/android"
+            android:shape="rectangle">
+            <solid android:color="#FF5252"/>
+            <corners android:radius="24dp"/>
+        </shape>
+    </drawable>
+    -->
+</resources>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#222326">
+
+    <!-- Animated punchline headline -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Let's chit-chat"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_centerInParent="true"
+        android:textColor="#e0e5f7"
+        android:fontFamily="sans-serif"
+        android:padding="8dp"/>
+
+    <!-- Bottom Sheet (Buttons) -->
+    <LinearLayout
+        android:id="@+id/bottomSheet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bottom_sheet_bg"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Google Button (centered horizontally) -->
+        <LinearLayout
+            android:id="@+id/googleBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/btn_google"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_google"
+                android:contentDescription="Google Logo"
+                android:layout_marginEnd="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Continue with Google"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="18sp"/>
+        </LinearLayout>
+
+        <!-- Sign Up Button (dark grey, pill) -->
+        <Button
+            android:id="@+id/signupBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Sign up"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_darkgrey"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="18sp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Log In Button (dark grey outline, pill) -->
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Log in"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_outline_darkgrey"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="18sp"/>
+    </LinearLayout>
+</RelativeLayout>

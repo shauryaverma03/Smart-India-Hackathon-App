@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="32dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/logo"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="Logo"
+            android:scaleType="fitCenter"
+            android:layout_gravity="center_horizontal"/>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Join CareerFlow Today"
+            android:textColor="#222222"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start your personalized career journey"
+            android:textColor="#888888"
+            android:textSize="18sp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="22dp"
+            android:layout_gravity="center_horizontal"/>
+
+        <!-- Google Signup Button -->
+        <LinearLayout
+            android:id="@+id/googleSignupBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/btn_google_outline"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:layout_gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Google Logo"
+                android:src="@drawable/ic_google" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="Sign up with Google"
+                android:textColor="#222222"
+                android:textSize="19sp"
+                android:textStyle="normal"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- or separator -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="18dp">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#EEEEEE"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  or  "
+                android:textColor="#888888"
+                android:textSize="16sp"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#EEEEEE"/>
+        </LinearLayout>
+
+        <!-- Full Name -->
+        <EditText
+            android:id="@+id/fullName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/field_bg"
+            android:hint="Full name"
+            android:paddingStart="14dp"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/field_bg"
+            android:hint="Work email address"
+            android:paddingStart="14dp"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:inputType="textEmailAddress"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/field_bg"
+            android:hint="Password (min. 6 characters)"
+            android:paddingStart="14dp"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:inputType="textPassword"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Create Account Button -->
+        <Button
+            android:id="@+id/createAccountBtn"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Create Account"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:fontFamily="sans-serif-medium"
+            android:background="@drawable/btn_create_account"
+            android:layout_marginBottom="18dp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Already have account -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? "
+            android:textColor="#222222"
+            android:textSize="17sp"
+            android:fontFamily="sans-serif"/>
+
+        <TextView
+            android:id="@+id/signInLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:textColor="#4978F4"
+            android:textSize="17sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="16dp"
+            android:layout_marginLeft="2dp"/>
+    </LinearLayout>
+</ScrollView>

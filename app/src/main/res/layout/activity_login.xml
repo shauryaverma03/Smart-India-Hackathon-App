@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="32dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/logo"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="Logo"
+            android:scaleType="fitCenter"
+            android:layout_gravity="center_horizontal"/>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Log in to your account"
+            android:textColor="#222222"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"/>
+
+        <!-- Google Login Button -->
+        <LinearLayout
+            android:id="@+id/googleLoginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/btn_google_outline"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="18dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:layout_gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_google"
+                android:contentDescription="Google Logo"
+                android:layout_marginEnd="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Continue with Google"
+                android:textStyle="normal"
+                android:textColor="#222222"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="19sp"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- or separator -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="18dp">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#EEEEEE"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  or  "
+                android:textColor="#888888"
+                android:textSize="16sp"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#EEEEEE"/>
+        </LinearLayout>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/emailEditText"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/field_bg"
+            android:hint="Email address"
+            android:paddingStart="14dp"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:inputType="textEmailAddress"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/field_bg"
+            android:hint="Password"
+            android:paddingStart="14dp"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:textColorHint="#888888"
+            android:inputType="textPassword"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Forgot password -->
+        <TextView
+            android:id="@+id/forgotPasswordLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Forgot your password?"
+            android:textColor="#4978F4"
+            android:textSize="16sp"
+            android:gravity="end"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Continue Button -->
+        <Button
+            android:id="@+id/continueBtn"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Continue"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:fontFamily="sans-serif-medium"
+            android:background="@drawable/btn_create_account"
+            android:layout_marginBottom="18dp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Don't have account -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account? "
+            android:textColor="#222222"
+            android:textSize="17sp"
+            android:fontFamily="sans-serif"/>
+
+        <TextView
+            android:id="@+id/signUpLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign up"
+            android:textColor="#4978F4"
+            android:textSize="17sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginLeft="2dp"
+            android:layout_marginBottom="16dp"/>
+    </LinearLayout>
+</ScrollView>
